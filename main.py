@@ -1663,6 +1663,9 @@ def shell():
             L = instaloader.Instaloader()
             L.context.login(username, password)
             sessionid = get_session_id(username, password)
+            if sessionid is None:
+                print("\n[!] Session ID could not be retrieved, please enter manually:")
+                sessionid = input(f"\ninstasploit({Fore.RED}sessionid{Style.RESET_ALL})> ").strip()
             print(f"[+] Sessionid is being used: {sessionid}")
             L.context._session.cookies.set("sessionid", sessionid)
             print("\n[+] Logged as: " + username + " Method: Instaloader [SUCCESS]")
