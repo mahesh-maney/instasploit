@@ -65,13 +65,14 @@ def get_session_id(username, password):
         }
     data = {
 
-            "username":username,
-            "reg_login":"0",
-            "enc_password":f"#PWD_INSTAGRAM:0:&:{password}",
-            "device_id":uuid4(),
-            "login_attempt_count":"0",
-            "phone_id":uuid4()
-            }
+        "username":username,
+        "reg_login":"0",
+        "enc_password":f"#PWD_INSTAGRAM:0:&:{password}",
+        "device_id":uuid4(),
+        "login_attempt_count":"0",
+        "phone_id":uuid4()
+        }
+        
     url = "https://i.instagram.com/api/v1/accounts/login/"
 
     response = requests.post(url=url,headers=headers,data=data)
