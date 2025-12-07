@@ -4,7 +4,7 @@
 **Instasploit performs deep analysis on any Instagram user. For example, you can list the users that any user follows, collect the email and phone numbers of the target user's followers or those who follow the target user, list the photos that the target user likes, or easily find out which users the target user comments on.**
 ## v4.0 Update 🏆
 **With the new update, we brought some new features. The new commands that come with the new update are as follows:** <br><br/>
-**Get the username hidden in the target story ✅**
+**Get the username hidden in the target story ✅**<br></br>
 **Fix Bugs ✅**
 ## All commands 💻
 **The commands available in instasploit are as follows:**
